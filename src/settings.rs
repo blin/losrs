@@ -62,6 +62,7 @@ pub struct OutputSettings {
     pub format: OutputFormat,
     pub ppi: f32,
     pub base_font_size: i32,
+    pub base_font_width_to_height_ratio: f32,
     pub line_height_scaling: f32,
 }
 
@@ -71,6 +72,7 @@ impl Default for OutputSettings {
             format: OutputFormat::Clean,
             ppi: 96.0,
             base_font_size: 12,
+            base_font_width_to_height_ratio: 0.625,
             line_height_scaling: 1.2,
         }
     }

@@ -3,6 +3,7 @@
 format = "clean"
 ppi = 96.0
 base_font_size = 12
+base_font_width_to_height_ratio = 0.625
 line_height_scaling = 1.2
 -- actions/01_action_name --
 RunLosrs
@@ -10,6 +11,7 @@ RunLosrs
 config show
 -- actions/01_action_envs --
 LOSRS__OUTPUT__FORMAT=typst
+LOSRS__OUTPUT__BASE_FONT_WIDTH_TO_HEIGHT_RATIO=0.5
 LOSRS__STORAGE__METADATA_MODE=in-graph-root
 -- actions/01_expected_stdout --
 {
@@ -17,6 +19,7 @@ LOSRS__STORAGE__METADATA_MODE=in-graph-root
     "format": "typst",
     "ppi": 96.0,
     "base_font_size": 12,
+    "base_font_width_to_height_ratio": 0.5,
     "line_height_scaling": 1.2
   },
   "storage": {

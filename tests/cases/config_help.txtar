@@ -59,6 +59,18 @@ Used with image based formats.
 
 [ENV: LOSRS__OUTPUT__BASE_FONT_SIZE]
 
+### base_font_width_to_height_ratio
+
+"base" font width to height ratio.
+
+It is best to set this to the same ratio as your terminal font ratio.
+
+Used with image based formats.
+
+[default: 0.625]
+
+[ENV: LOSRS__OUTPUT__BASE_FONT_WIDTH_TO_HEIGHT_RATIO]
+
 ### line_height_scaling
 
 Height of the line relative to the font size.

@@ -207,8 +207,6 @@ fn markdown_to_typst(markdown: String) -> Result<Typst> {
     Ok(Typst(stdout))
 }
 
-// The 0.625 ratio is better suited for monospace fonts, but we use it regardless.
-const FONT_HEIGHT_TO_WIDTH_SCALING: f32 = 0.625;
 // Fun fact: "desktop publishing point" is exactly 1/72 of an inch.
 const POINTS_PER_INCH: f32 = 72.0;
 
@@ -234,7 +232,7 @@ fn build_typst_frontmatter(
     let ppi = output_settings.ppi;
     let ui_scaling = ppi / base_ppi;
 
-    let width_pt = columns * (base_font_size_pt * FONT_HEIGHT_TO_WIDTH_SCALING);
+    let width_pt = columns * (base_font_size_pt * output_settings.base_font_width_to_height_ratio);
     let width_in = width_pt / POINTS_PER_INCH;
     let width_scaled_in = width_in * ui_scaling;
 

@@ -3,6 +3,7 @@
 format = "clean"
 ppi = 96.0
 base_font_size = 12
+base_font_width_to_height_ratio = 0.625
 line_height_scaling = 1.2
 -- actions/01_action_name --
 RunLosrs
@@ -14,6 +15,7 @@ config show
     "format": "clean",
     "ppi": 96.0,
     "base_font_size": 12,
+    "base_font_width_to_height_ratio": 0.625,
     "line_height_scaling": 1.2
   },
   "storage": {
